@@ -1,0 +1,15 @@
+{
+  "name": "abi-calldata-encoder",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "author": "Ethan Bryant",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "encode": "node --experimental-strip-types src/cli.ts",
+    "test": "node --experimental-strip-types --test tests/"
+  }
+}
